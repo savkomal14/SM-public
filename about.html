@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&family=Space+Grotesk:wght@100..900&family=Syne:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-variant":"#2e334f","inverse-surface":"#dee1ff","tertiary-container":"#957eff","on-tertiary-container":"#2b008a","surface-container":"#191e38","on-error":"#690005","secondary-fixed":"#c5f262","on-primary-fixed":"#400200","on-tertiary-fixed-variant":"#4810ce","on-secondary-container":"#202e00","inverse-on-surface":"#2a2f4a","secondary":"#aad549","on-primary-fixed-variant":"#900d00","inverse-primary":"#b7230f","surface-tint":"#ffb4a6","on-error-container":"#ffdad6","on-surface-variant":"#e4beb7","error-container":"#93000a","on-primary":"#660600","on-secondary":"#263500","surface-container-low":"#151a34","secondary-container":"#769d0d","on-background":"#dee1ff","on-tertiary":"#31009a","tertiary":"#cabeff","outline-variant":"#5b403b","on-secondary-fixed":"#141f00","tertiary-fixed-dim":"#cabeff","primary-fixed-dim":"#ffb4a6","tertiary-fixed":"#e6deff","surface-container-lowest":"#070c26","primary-container":"#ff573d","on-secondary-fixed-variant":"#384e00","background":"#0c112b","on-surface":"#dee1ff","primary-fixed":"#ffdad4","on-primary-container":"#5b0500","surface-dim":"#0c112b","surface-container-highest":"#2e334f","surface-container-high":"#232843","primary":"#ffb4a6","on-tertiary-fixed":"#1c0062","secondary-fixed-dim":"#aad549","outline":"#aa8983","surface-bright":"#333753","surface":"#0c112b","error":"#ffb4ab"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"1.25rem","margin-tablet":"2rem","space-md":"1.5rem","space-lg":"2.5rem","space-sm":"0.75rem","gutter-mobile":"1rem","gutter":"1.5rem","space-xl":"4.5rem","space-xs":"0.375rem","margin":"4rem"},"fontFamily":{"headline-xl":["Syne"],"body-md":["Plus Jakarta Sans"],"display-2xl-mobile":["Syne"],"label-caps":["Space Grotesk"],"headline-md":["Syne"],"headline-xl-mobile":["Syne"],"display-2xl":["Syne"],"body-sm":["Plus Jakarta Sans"],"mono-data":["Space Grotesk"],"headline-lg-mobile":["Syne"],"headline-lg":["Syne"],"body-xl":["Plus Jakarta Sans"]},"fontSize":{"headline-xl":["64px",{"lineHeight":"68px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"display-2xl-mobile":["48px",{"lineHeight":"52px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-caps":["12px",{"lineHeight":"16px","letterSpacing":"0.12em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl-mobile":["36px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-2xl":["96px",{"lineHeight":"96px","letterSpacing":"-0.04em","fontWeight":"800"}],"body-sm":["14px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"400"}],"mono-data":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-lg":["40px",{"lineHeight":"46px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-xl":["20px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface selection:bg-secondary selection:text-on-secondary-fixed"><header class="fixed top-0 left-0 w-full z-50 pointer-events-none"><div class="h-20 w-full px-margin-mobile md:px-margin-tablet lg:px-margin flex items-center justify-between"><div class="pointer-events-auto flex items-center justify-between w-full bg-surface-container-low/80 backdrop-blur-xl rounded-full px-space-md py-space-xs shadow-[0_8px_32px_rgba(255,87,61,0.08)]"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center"><span class="font-headline-md text-headline-md text-secondary font-extrabold tracking-tight">SM</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight uppercase leading-none">SM PUBLICITY</span><span class="font-label-caps text-label-caps text-on-surface-variant tracking-widest mt-1">INTEGRATED ADVERTISING & DIGITAL AGENCY</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-surface-container-highest text-secondary font-bold rounded-full px-space-sm py-1"><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors bg-surface-container-highest text-secondary font-bold rounded-full px-space-sm py-1" data-path="about-us" href="#">About Us</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="services" href="#">Services</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="our-work" href="#">Our Work</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="portfolio" href="#">Portfolio</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="careers" href="#">Careers</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="partners" href="#">Partners</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="blog" href="#">Blog</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors px-2 py-1" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm"><div class="hidden 2xl:flex flex-col text-right pr-space-xs"><span class="font-mono-data text-mono-data text-secondary tracking-widest">SURAT · GUJARAT</span><span class="font-label-caps text-label-caps text-on-surface-variant">[21°10' N, 72°50' E]</span></div><a class="flex items-center gap-2 bg-secondary text-on-secondary-fixed font-label-caps text-label-caps uppercase px-space-md py-space-xs rounded-lg hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="contact" href="#"><span class="font-bold">LET'S TALK</span><span class="material-symbols-outlined text-sm leading-none">arrow_outward</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCW_6XHImMCM0K6niKRzQHIpHn8JXSigjF5WqggmYF5htf-CQqM-ewxEjVhkn6TSGU6fUJHhJzqA06NMGiWGFaMryFvzf17o9CUwEu1CmqRC18lPGoCnWUHWdcvsU0qYJJua4x63eu3pMkc8vxyyKclEqUNY08BGnCc4NYAWM2Mun47WOWiic5Eo7yin8IDDIz-nvJXGw6xX5UUetVW9x0c-H1B_WzD_bhy_oicaIAd"/></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- 1. IMMERSIVE HERO SECTION -->
+<section class="relative w-full overflow-hidden px-margin-mobile md:px-margin-tablet lg:px-margin pt-space-lg pb-space-xl">
+<!-- Atmospheric glows -->
+<div class="absolute -top-32 -left-20 w-[550px] h-[550px] rounded-full bg-tertiary-container/15 blur-[120px] pointer-events-none"></div>
+<div class="absolute top-1/3 -right-28 w-[600px] h-[600px] rounded-full bg-primary-container/10 blur-[140px] pointer-events-none"></div>
+<div class="absolute -bottom-24 left-1/2 -translate-x-1/2 w-[700px] h-[350px] rounded-full bg-secondary/10 blur-[130px] pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Content Column -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Eyebrow Tag -->
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-surface-container-high/90 shadow-md">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">GET TO KNOW US · SURAT [21°10′ N, 72°50′ E]</span>
+</div>
+<!-- Headline -->
+<h1 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          BEHIND EVERY <span class="bg-gradient-to-r from-tertiary via-secondary to-primary bg-clip-text text-transparent">GREAT BRAND</span>, THERE’S A <span class="bg-gradient-to-r from-primary-container via-primary to-secondary bg-clip-text text-transparent">GREAT STORY</span>.
+        </h1>
+<!-- Supporting Copy -->
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl leading-relaxed">
+          We’re an integrated marketing agency in Surat, Gujarat. Complete one stop marketing solutions for your business. We combine raw creative courage with data-driven execution to elevate regional champions into national icons.
+        </p>
+<!-- CTA Cluster -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="px-space-md py-3 rounded-lg bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase tracking-wider hover:bg-surface-bright transition-all shadow-sm flex items-center gap-2" href="#story">
+<span>EXPLORE OUR STORY</span>
+<span class="material-symbols-outlined text-sm">arrow_downward</span>
+</a>
+<a class="px-space-md py-3 rounded-lg bg-secondary text-on-secondary-fixed font-label-caps text-label-caps uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_0_24px_rgba(199,244,100,0.3)] flex items-center gap-2" data-path="contact" href="#">
+<span>LET’S TALK</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+</div>
+<!-- Metric Badges -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-secondary">10+ Yrs</span>
+<span class="font-mono-data text-mono-data text-on-surface-variant mt-1">Gujarat Authority</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-tertiary">500+</span>
+<span class="font-mono-data text-mono-data text-on-surface-variant mt-1">Omnichannel Campaigns</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low shadow-sm flex flex-col">
+<span class="font-headline-md text-headline-md text-primary">100%</span>
+<span class="font-mono-data text-mono-data text-on-surface-variant mt-1">Client Commitment</span>
+</div>
+</div>
+</div>
+<!-- Right Column: 3D Tubular Sculpture Artwork -->
+<div class="lg:col-span-5 relative flex items-center justify-center">
+<div class="relative w-full max-w-[520px] aspect-square rounded-full p-4 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-tertiary/20 via-primary-container/20 to-secondary/20 blur-2xl animate-pulse"></div>
+<div class="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl bg-surface-container-lowest">
+<img class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" data-alt="A futuristic 3D abstract chrome and neon tubular toroid knot, twisting in radiant loops with electric cyan and warm sunset coral reflections, glossy floating specular spheres orbiting around it against a deep midnight space background with delicate ambient glow and cinematic rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYV1M6iS7lTqX2mOYn4rvk35CLxA1KINg_MrA7IHi7UoRkpWSrI7gdx6k9vhCJcebxyvHq_R0ZJdHGHiEn0Jof2RK3BYTuKkPmvGsmZ7i3rBVItVAnxhtiLenXZg2sNxq7azrlZf8M57TX1dYy31dFm_mE_Ylk8e3nkPsrc7p5Cpg4bgUv8OwqFSfWZE4qe3iwTyxD29KfSiK0ygd0ONu1QV5lfBuUoISKY8LiTdA"/>
+</div>
+<!-- Orbiting pill badge -->
+<div class="absolute -bottom-4 right-4 z-20 px-space-sm py-2 rounded-full bg-surface-container-high/90 backdrop-blur-md shadow-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">flare</span>
+<span class="font-mono-data text-mono-data text-on-surface tracking-wider">CREATIVE ATELIER SURAT</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Animated scroll track indicator -->
+<div class="w-full flex justify-center items-center mt-space-lg">
+<div class="flex flex-col items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">SCROLL TO DISCOVER</span>
+<div class="w-5 h-9 rounded-full bg-surface-container-high flex justify-center p-1 shadow-inner">
+<div class="w-1.5 h-2.5 rounded-full bg-secondary animate-bounce"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. EDITORIAL BRAND STATEMENT & SPLIT INTRODUCTION -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface-container-lowest" id="story">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">AGENCY MANIFESTO & PHILOSOPHY</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase max-w-4xl tracking-tight">
+          WE BELIEVE IN THE POWER OF <span class="bg-gradient-to-r from-secondary to-primary-container bg-clip-text text-transparent">GREAT IDEAS.</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Left narrative card -->
+<div class="lg:col-span-6 bg-surface-container-low p-space-lg rounded-2xl shadow-xl flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-primary font-mono-data text-mono-data">
+<span class="material-symbols-outlined text-sm">hub</span>
+<span>SYNCHRONIZED COMMERCIAL CATALYSTS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Founded on the belief that regional businesses possess global caliber, SM PUBLICITY crafts end-to-end campaigns that dominate attention across offline and online spheres. From high-octane box cricket championships and prime highway billboard corridors to sophisticated WhatsApp Business API funnels and hyper-targeted performance marketing, we architect marketing ecosystems that deliver undisputed commercial leverage.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              We do not treat media channels as isolated silos. Our creative engineers integrate high-velocity print production, ambient venue activations, and responsive digital journeys under one strategic roof in Surat.
+            </p>
+</div>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm bg-surface-container-high rounded-xl">
+<span class="font-headline-md text-headline-md text-secondary">360°</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Full-funnel agency capabilities under one roof</p>
+</div>
+<div class="p-space-sm bg-surface-container-high rounded-xl">
+<span class="font-headline-md text-headline-md text-tertiary">#1</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Top-rated integrated ad agency in Surat</p>
+</div>
+</div>
+</div>
+<!-- Right Multi-layered Visual Collage -->
+<div class="lg:col-span-6 grid grid-cols-2 gap-space-sm">
+<div class="relative rounded-2xl overflow-hidden shadow-lg bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="High-end luxury corporate branding stationery mockup featuring sleek black matte business cards with glowing neon foil typography and clean graphic design layouts arranged neatly on a dark textured desk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw2L0xQ8b2chrwfKpFPN1jhYQqrKOAJNxa3vxiIpxyWd41smFXxAbHldZbJxlpaC0djVm9Hbr2wNpt4nWLF2aZ187AAT2sIT48l-ya3EnAid2_StLlan5crQ1K5PHDh4os7c0f6-HRefUuZILoz7ozrvyma5qPlG6hcerqVY2mFS_bk_ui5G5fJ87wlxuAdTap_Jm6qVxI6zHADZwPIDySQTkRmsEQ5Ca6rdkjURc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent p-space-sm flex flex-col justify-end">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Brand Identity</span>
+<span class="font-body-sm text-body-sm text-on-surface">Precision Craftsmanship</span>
+</div>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-lg bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern digital marketing analytics dashboard glowing on multiple ultra-wide monitor screens in a dark creative agency suite, displaying conversion rates, performance spikes, and omnichannel reach data visualizations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGiMEC71cDSFyshPzTehj-uikdQl5QQDj4tQuSh__Y2iEzCULpxN2I0M_6o2mPqIbDgroZFX7e6IfEJqwhXIIYeOO4qqU7NviJFtX97S-4_f4WasOceDz5D_fkv0B0jO6SaSQaJWxpJyiEhwW-fO-lZo89DkI73RRtpprANBldusivYe5tW-2A8zO1KjnXQzt_RFJZvTibFV1S44bXGZbufcS3hrhKGiBX_8WJpmA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent p-space-sm flex flex-col justify-end">
+<span class="font-label-caps text-label-caps text-primary uppercase">Performance Hub</span>
+<span class="font-body-sm text-body-sm text-on-surface">Data-Driven Growth</span>
+</div>
+</div>
+<div class="col-span-2 relative h-48 rounded-2xl overflow-hidden shadow-lg bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Massive illuminated modern highway outdoor advertising hoardings along a vibrant evening city arterial route with streaks of vehicle neon tail lights and deep midnight atmosphere in Gujarat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3c3ftGxSedEI6EpEyxN31CwFD0T-xMOKqrrF18x49S-dl6204Qcx4o2QDJFipFF71WfDPqVDH55K_wNJCuXzSoe89i87IVvWVHYV8VFsEUeTK6HK0aTbm2jTArHOHoQP5xvaRJyXm2MC_iXrhXdP1YJe_22JSy92RBYydOfSITCzfXqbFFUKQKDYCylsN3oj6kLpAdkULFwCMcpa6GQBXaPdTz1_xRb39YMXHgJQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest/90 via-surface-container-lowest/40 to-transparent p-space-md flex flex-col justify-center max-w-sm">
+<span class="font-label-caps text-label-caps text-tertiary uppercase">OOH & Activations</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">Ground-Level Dominance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">From premier sports box leagues to major city bypass gantries.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. ABOUT FOUNDER SECTION — 'THE VISIONARY BEHIND SM PUBLICITY' -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">LEADERSHIP SPOTLIGHT</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          THE VISIONARY BEHIND <span class="bg-gradient-to-r from-secondary to-tertiary bg-clip-text text-transparent">SM PUBLICITY</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Founder Portrait Card -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-3xl overflow-hidden bg-surface-container-low shadow-2xl p-4">
+<div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Professional high-resolution executive portrait of Indian entrepreneur Pradum Prajapati, Founder of SM Publicity, dressed in a sharp tailored dark navy blazer, smiling with quiet confidence against a dark studio background illuminated by soft cyan and warm coral cinematic rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJKW9mGEFk5lC76B55wHpfv6iC4DmSGWK7sOQd_RVxIGXqCkzvrB3kHzMoAP92i_lon2-9uek6HOesiRhoBZzzM8hmt0iakbaadk0xatIa32DDJIpckB6jSxcgEjwDBXEywzmZieaNhTcPmw2sWVNK438ibfuznX-pqDrk8z4Up4s30JKxDZK_-ptuTe9ZOdfu9-A1LkJ4f11YmiWDcDA8OOndUw_xK0U5ITrWTVY"/>
+</div>
+<!-- Floating Credential Chip -->
+<div class="absolute bottom-8 left-8 right-8 p-space-sm rounded-xl bg-surface-container-highest/90 backdrop-blur-md shadow-lg flex items-center justify-between">
+<div>
+<span class="font-headline-md text-headline-md text-on-surface block leading-tight">Pradum Prajapati</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Founder & Managing Director</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-lg">verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Founder Bio & Accolades -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+<strong class="text-secondary font-bold">Pradum Prajapati</strong> is the esteemed Founder and Managing Director of SM PUBLICITY, a leading ad agency in Surat. Holding an MBA in Marketing, he possesses over 7 years of extensive experience in the media industry.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              With a strategic vision and a driven, professional approach, Mr. Pradum has contributed to prominent organizations such as <strong class="text-on-surface font-semibold">Divya Bhaskar News Paper (DB GROUP)</strong>, <strong class="text-on-surface font-semibold">JUST DIAL LTD</strong>, <strong class="text-on-surface font-semibold">INDIAMART INTERMESH LTD</strong> and <strong class="text-on-surface font-semibold">TRADEINDIA</strong>. Throughout his career, he has gained comprehensive expertise across a wide range of industries, including Information Technology, Food & Beverage, Real Estate, Jewelry, Automotive, and Consumer Goods.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              His leadership at SM PUBLICITY has played a pivotal role in establishing the agency as a trusted ad agency in Surat, known for delivering impactful and effective advertising solutions. Mr. Pradum’s career is marked by notable recognitions, including the <strong class="text-secondary font-semibold">CEO Award</strong>, <strong class="text-tertiary font-semibold">Best Market Head Award</strong>, and the prestigious <strong class="text-primary font-semibold">Best Station-Sales Award</strong>.
+            </p>
+</div>
+<!-- Accolade Badges Strip -->
+<div class="flex flex-wrap gap-2 pt-space-xs">
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-secondary font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">workspace_premium</span> 10+ Years Exp
+            </span>
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-tertiary font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">school</span> MBA in Marketing
+            </span>
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-primary font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">trending_up</span> Growth Hacker
+            </span>
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">military_tech</span> CEO Award Recipient
+            </span>
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">stars</span> Best Market Head Award
+            </span>
+<span class="px-space-sm py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-xs">emoji_events</span> Best Station-Sales Award
+            </span>
+</div>
+<!-- Founder Direct Connect Button -->
+<div class="pt-space-xs">
+<a class="inline-flex items-center gap-2 px-space-md py-3 rounded-lg bg-secondary text-on-secondary-fixed font-label-caps text-label-caps uppercase hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_0_20px_rgba(199,244,100,0.3)]" href="https://wa.me/+917600171298" rel="noopener noreferrer" target="_blank">
+<span>CONNECT DIRECTLY WITH FOUNDER</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. WHY CHOOSE SM PUBLICITY — 'TRUSTED BY LEADING BRANDS' -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-4xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">WHY CHOOSE SM PUBLICITY</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          TRUSTED BY <span class="bg-gradient-to-r from-primary via-tertiary to-secondary bg-clip-text text-transparent">LEADING BRANDS</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-2">
+          Choosing the right marketing partner can transform your business — and that’s where SM Publicity stands apart. We bring deep industry experience, innovative strategies, and strong execution capabilities to deliver impactful branding and advertising solutions across India. From digital campaigns to ground-level promotions, we ensure your brand reaches the right audience at the right time. Our focus is simple: <span class="text-on-surface font-semibold">Maximum Visibility, Strong Branding, and Real Business Growth.</span>
+</p>
+</div>
+<!-- 3 Oversized Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- 01 Card -->
+<div class="group bg-surface-container-low p-space-lg rounded-2xl shadow-xl flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-xl text-headline-xl text-surface-container-highest group-hover:text-secondary transition-colors font-extrabold">01</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">domain</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Multi-Industry Expert</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Deep proven track record spanning Information Technology, Food & Beverage, Real Estate, Fine Jewelry, Automotive, and FMCG brands across Gujarat and national markets. We understand the specific growth levers of diverse commercial verticals.
+            </p>
+</div>
+<div class="flex items-center gap-2 pt-2 text-secondary font-mono-data text-mono-data">
+<span>SECTOR EXPERTISE</span>
+<span class="material-symbols-outlined text-sm">east</span>
+</div>
+</div>
+<!-- 02 Card -->
+<div class="group bg-surface-container-low p-space-lg rounded-2xl shadow-xl flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-xl text-headline-xl text-surface-container-highest group-hover:text-primary transition-colors font-extrabold">02</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">trophy</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Award Winner</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Honored with prestigious media industry recognitions including the CEO Award, Best Market Head Award, and monumental Best Station-Sales records. Our methodology consistently sets commercial performance benchmarks.
+            </p>
+</div>
+<div class="flex items-center gap-2 pt-2 text-primary font-mono-data text-mono-data">
+<span>PROVEN TRACK RECORD</span>
+<span class="material-symbols-outlined text-sm">east</span>
+</div>
+</div>
+<!-- 03 Card -->
+<div class="group bg-surface-container-low p-space-lg rounded-2xl shadow-xl flex flex-col justify-between gap-space-md hover:bg-surface-container transition-all duration-300">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-xl text-headline-xl text-surface-container-highest group-hover:text-tertiary transition-colors font-extrabold">03</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">campaign</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Media Specialist</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Unrivaled access to prime high-reach media networks including Divya Bhaskar Group, JustDial, IndiaMART, TradeIndia, premier Box Cricket leagues, prime highway hoardings, and transit media networks across Western India.
+            </p>
+</div>
+<div class="flex items-center gap-2 pt-2 text-tertiary font-mono-data text-mono-data">
+<span>UNMATCHED REACH</span>
+<span class="material-symbols-outlined text-sm">east</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. OUR STRENGTH, OUR TEAM — 'THE PEOPLE BEHIND THE IDEAS' -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-4xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">OUR STRENGTH, OUR TEAM</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          THE PEOPLE BEHIND <span class="bg-gradient-to-r from-secondary via-primary-container to-tertiary bg-clip-text text-transparent">THE IDEAS</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-2">
+          At SM Publicity, our strength lies in a dynamic team of marketing experts, creative professionals, and a reliable network of partners who work together to deliver impactful results. From strategic planning to on-ground execution, our team ensures every campaign is handled with precision, creativity, and commitment. We don’t just work as a service provider — we act as your growth partner.
+        </p>
+</div>
+<!-- 3x2 Editorial Team Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- 1. Pradum Prajapati -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait photo of Pradum Prajapati, founder and growth strategist in a dark tailored blazer with cinematic rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkjsCxH7Oy54O5GeZhtfukL5HdVW-rPxhJgNe7JZwhqHAmjsJLA6RHDG8uLNa24PZGt_YyEFGDXWH9jPb5EJaJFqx73LgeqgeAi1N1FSwXBdVs6UGo_TgSWmP8O1fW6wwyPK75LwHDs0ZHY8DczMdOSbytKTK6Xzdi7-AEA0zL8x7P74dpvYe9QX8lCKWK9LXhWynxIo8ZK4GI2rTbBw5NEbDPGUd-na5xgDXagyg"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-secondary text-on-secondary-fixed font-label-caps text-label-caps uppercase">Founder</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Pradum Prajapati</h3>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Founder & Growth Strategist</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Ex-Divya Bhaskar, MBA in Marketing. Directing omnichannel brand narratives and national scale client strategies.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Media Architecture</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">OOH Networks</span>
+</div>
+</div>
+</div>
+<!-- 2. Rahul Sharma -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Professional studio portrait of Rahul Sharma, an Indian marketing strategist with stylish glasses and smart charcoal suit against a moody dark blue backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuNeQY3MSlpA8CjJuJTKlWsSPKYSuG4nFjYQGuJv0mFOn9MCNt5wabbmnlPiX0cZ04F-hLI86rcnTnnis114CMkXCgdad0H-Amq8ktp9Ram2PjE70JyxQosNEyNUAudI5ChODV0xrHEPG2R2t6oz0BXoHXueCpm_Wsm5AON4ISNlJ1Ht8ck33V02CGI8gDaC4qUGJopk3BLD7DuSc3jFVD1LyngB7J7NC1Fi4E5xo"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label-caps text-label-caps uppercase">Strategy Head</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Rahul Sharma</h3>
+<span class="font-label-caps text-label-caps text-tertiary uppercase tracking-wider">Marketing Strategy Head</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Specialist in omnichannel sales funnels, media budget allocations, and performance optimization for commercial retail.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Omnichannel Funnels</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Media Buying</span>
+</div>
+</div>
+</div>
+<!-- 3. Riya Shah -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Chic studio portrait of creative director Riya Shah with elegant contemporary attire and confident creative poise against a dark indigo background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3ftAWhnHPaYUgpUTmTHZ7FyUqMAhqJP0wuVjXmhrv-GsPyUdmWndHBqDvztOIyhISE4wl0JFUrcspR0Uf7_BE2oyvuszv7qU0MRcNYonTAm5lXnVX14tS3TjpX46uLEdeeQMaoIGOVxjyWvqohtcaYoCde7SyYcTY7faf0E5j56K3PmodI3HXSNKmv2GHpe_TD9OgvY8YnZVYHp7c_FQhiWh5IqT0-C5u8ewiJ5w"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase">Creative Lead</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Riya Shah</h3>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider">Creative Director</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Directs brand identity systems, premium packaging aesthetics, visual editorial design, and avant-garde art direction.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Brand Systems</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Luxury Packaging</span>
+</div>
+</div>
+</div>
+<!-- 4. Kunal Mehta -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern studio portrait of Kunal Mehta, a young Indian digital performance marketer smiling in front of soft ambient blue studio monitors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGOgfn9rtr3iprGUyoGTp4BiRzxH5i_0iFOEjH31xhOsajoKexRIKI1PgUPYq_T9Aso6zST2LBEoWiObitZYK0RhqH7n2l_a4FODTe0LkvLwItgOYu-HPMPtyk1xTleL0EEkmLmBIK5VVlNjXfU_bc1c8QcUWbF5sGQCsPxuOaQBijGuKXK0s39gVybJ1Dl5OWkodPflf3KEC5HSqVsaRWHocAALAaoAMm18W4kHY"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-surface-container-highest text-secondary font-label-caps text-label-caps uppercase">Performance Lead</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Kunal Mehta</h3>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Digital Marketing Specialist</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Mastery over Meta & Google Performance Max algorithms, programmatic ad buying, WhatsApp API flows, and SEO.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Meta Ads</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Google Ads PMax</span>
+</div>
+</div>
+</div>
+<!-- 5. Sanjay Patel -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of Sanjay Patel, experienced Indian operations and print media director in dark navy shirt with confident gaze in a sleek office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuBfkjA_pvXIYBjJLuMfKW9PBT2-XSgLzBLbenoSYh2D6YhH1UWQytPgLu2JTccHwVMxdKm_YZcOJRfXd266fFPZzhGq56Lhf4An9aNgXvGfS14m-x4-BahY1NKBgqGgQnrHSB_XwsohcjJpvxvh490mDRIZKelDSV48-_LVqZ94AWTFxiRpgAcqBO9QgrQbqme169Voxut2IGuvvSNhlpSI4T-CGKBX6Ji4fcyk4"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-surface-container-highest text-tertiary font-label-caps text-label-caps uppercase">Operations</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Sanjay Patel</h3>
+<span class="font-label-caps text-label-caps text-tertiary uppercase tracking-wider">Media & Vendor Coordinator</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Coordinates Gujarat-wide highway billboards, Box Cricket tournament sponsorships, print presses, and outdoor fabrications.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Outdoor Billboards</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Print Production</span>
+</div>
+</div>
+</div>
+<!-- 6. Pooja Jain -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-80 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Warm and polished portrait of Pooja Jain, a client success manager in smart business professional attire with warm ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbj23s8HDFQteoH2mdevbC4U3dmk7ihrZpl7UbeglmKqRlwWjFXit1X1RV8RWQPmJaGWiN46vxiL-bZF9Y09DYKGb8zSJlyXeE_3MZPRmh76qa4ez8CNVLn-Dx8gSlQsvh5fCttQiQpQrWFbF9gSLh3nsTzvWhyg4a3VuXvrd6odCZSUWiPrzN0JvA2zb5PMRdVaDlqhBITkX5xNgBF7HPuqtQ6kCRikcYsIcrMhY"/>
+<div class="absolute top-4 left-4">
+<span class="px-space-xs py-1 rounded-full bg-surface-container-highest text-primary font-label-caps text-label-caps uppercase">Client Success</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Pooja Jain</h3>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider">Client Relationship Manager</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Dedicated partner liaison ensuring rapid turnaround times, seamless campaign onboarding, and transparent ROI communication.</p>
+<div class="flex flex-wrap gap-1.5 pt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Account Strategy</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-mono-data text-mono-data text-on-surface">Growth Onboarding</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. WHAT MAKES OUR TEAM DIFFERENT — 5 CORE TEAM STRENGTHS -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">WHY OUR TEAM EXCELS</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          WHAT MAKES OUR <span class="bg-gradient-to-r from-secondary to-tertiary bg-clip-text text-transparent">TEAM DIFFERENT</span>
+</h2>
+</div>
+<!-- 5 Bento Strengths Cards -->
+<div class="flex flex-col gap-space-sm">
+<!-- 01 -->
+<div class="group bg-surface-container-low p-space-md rounded-2xl shadow-lg hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-lg text-headline-lg text-secondary/30 group-hover:text-secondary font-extrabold transition-colors">01</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">psychology</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Experienced Professionals</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Skilled experts with hands-on experience in advertising & branding across premier regional and national agencies.</p>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-secondary uppercase tracking-widest self-end md:self-auto">SENIOR MASTERY</span>
+</div>
+<!-- 02 -->
+<div class="group bg-surface-container-low p-space-md rounded-2xl shadow-lg hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-lg text-headline-lg text-tertiary/30 group-hover:text-tertiary font-extrabold transition-colors">02</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">public</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Pan India Network</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Strong vendor & media connections across multiple metropolitan hubs and tier-2 growth corridors.</p>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-tertiary uppercase tracking-widest self-end md:self-auto">NATIONAL SCALE</span>
+</div>
+<!-- 03 -->
+<div class="group bg-surface-container-low p-space-md rounded-2xl shadow-lg hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-lg text-headline-lg text-primary/30 group-hover:text-primary font-extrabold transition-colors">03</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">lightbulb</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Creative & Strategic Approach</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Innovative ideas backed by result-driven strategies that captivate audiences and trigger verifiable conversions.</p>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-primary uppercase tracking-widest self-end md:self-auto">ROI FORMULAS</span>
+</div>
+<!-- 04 -->
+<div class="group bg-surface-container-low p-space-md rounded-2xl shadow-lg hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-lg text-headline-lg text-secondary/30 group-hover:text-secondary font-extrabold transition-colors">04</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">all_inclusive</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">End-to-End Execution</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">From creative planning to real-world on-ground execution — every facet delivered seamlessly under one roof.</p>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-secondary uppercase tracking-widest self-end md:self-auto">SEAMLESS DELIVERY</span>
+</div>
+<!-- 05 -->
+<div class="group bg-surface-container-low p-space-md rounded-2xl shadow-lg hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-headline-lg text-headline-lg text-tertiary/30 group-hover:text-tertiary font-extrabold transition-colors">05</span>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">handshake</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Client-Centric Team</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Focused on building long-term relationships, delivering authentic enterprise value, and continuous brand evolution.</p>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-tertiary uppercase tracking-widest self-end md:self-auto">PARTNER MENTALITY</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. TRUSTED PARTNERS & MEDIA NETWORKS -->
+<section class="relative w-full py-space-xl bg-surface overflow-hidden">
+<div class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin mb-space-md">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">STRATEGIC ALLIANCES</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">
+          COLLABORATIVE ECOSYSTEM & <span class="bg-gradient-to-r from-secondary to-primary-container bg-clip-text text-transparent">TRUSTED PARTNERS</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">
+          SM PUBLICITY maintains direct integration with premier national media conglomerates, Gujarat retail leaders, and Tier-1 digital networks.
+        </p>
+</div>
+</div>
+<!-- Dual Animated Marquees -->
+<div class="w-full flex flex-col gap-space-sm">
+<!-- Row 1: Forward -->
+<div class="w-full overflow-hidden whitespace-nowrap py-3 bg-surface-container-low shadow-sm flex items-center">
+<div class="flex items-center gap-space-lg animate-[marquee_25s_linear_infinite]">
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">DIVYA BHASKAR GROUP</span>
+<span class="text-secondary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">HAVMOR MOBILE</span>
+<span class="text-primary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">KALAMANDIR JEWELLERS</span>
+<span class="text-tertiary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">KIRAN HOSPITAL</span>
+<span class="text-secondary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">JUST DIAL</span>
+<span class="text-primary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">INDIAMART</span>
+<span class="text-tertiary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">TRADEINDIA</span>
+<span class="text-secondary">•</span>
+</div>
+</div>
+<!-- Row 2: Reverse -->
+<div class="w-full overflow-hidden whitespace-nowrap py-3 bg-surface-container-low shadow-sm flex items-center">
+<div class="flex items-center gap-space-lg animate-[marquee-reverse_30s_linear_infinite]">
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">SURAT RETAIL FEDERATION</span>
+<span class="text-tertiary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">BOX CRICKET SPONSORSHIPS</span>
+<span class="text-secondary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">WHATSAPP ENTERPRISE API</span>
+<span class="text-primary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">HIGHWAY HOARDINGS GUJARAT</span>
+<span class="text-tertiary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest">LUXURY PACKAGING</span>
+<span class="text-secondary">•</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant/80 tracking-widest uppercase">META & GOOGLE ADS</span>
+<span class="text-primary">•</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. IMMERSIVE CONVERSION FINALE -->
+<section class="relative w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl bg-surface-container-lowest overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-surface-container-high/40 via-surface-container-lowest to-surface-container-lowest pointer-events-none"></div>
+<div class="relative z-10 max-w-5xl mx-auto rounded-3xl bg-surface-container p-space-lg md:p-space-xl shadow-2xl flex flex-col items-center text-center gap-space-md">
+<!-- Glow ambient element -->
+<div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary shadow-[0_0_30px_rgba(199,244,100,0.3)]">
+<span class="material-symbols-outlined text-3xl">rocket_launch</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">START YOUR EVOLUTION</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight max-w-3xl">
+          LET’S BUILD SOMETHING <span class="bg-gradient-to-r from-secondary via-primary to-tertiary bg-clip-text text-transparent">GREAT TOGETHER.</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto leading-relaxed mt-2">
+          Your next big idea starts with the right creative partner. Reach out directly to Pradum Prajapati and our senior creative strategists in Surat.
+        </p>
+</div>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center justify-center gap-space-sm pt-space-xs">
+<a class="px-space-lg py-3 rounded-lg bg-secondary text-on-secondary-fixed font-label-caps text-label-caps uppercase hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_0_24px_rgba(199,244,100,0.4)] flex items-center gap-2" data-path="contact" href="#">
+<span>START A CONVERSATION</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+<a class="px-space-lg py-3 rounded-lg bg-surface-container-highest text-on-surface font-label-caps text-label-caps uppercase hover:bg-surface-bright transition-all shadow-sm flex items-center gap-2" href="https://wa.me/+917600171298" rel="noopener noreferrer" target="_blank">
+<span>WHATSAPP PRADUM DIRECTLY</span>
+<span class="material-symbols-outlined text-sm text-secondary">chat</span>
+</a>
+</div>
+<!-- Headquarters note -->
+<div class="pt-space-xs flex items-center gap-2 text-on-surface-variant font-mono-data text-mono-data">
+<span class="material-symbols-outlined text-sm text-secondary">location_on</span>
+<span>124, First Floor, Massimo Complex, Bhimrad Althan Canal Rd, Surat - 395007</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple CSS keyframes injection for horizontal marquee animation
+  if (!document.getElementById('sm-custom-marquee-styles')) {
+    const style = document.createElement('style');
+    style.id = 'sm-custom-marquee-styles';
+    style.textContent = `
+      @keyframes marquee {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-50%); }
+      }
+      @keyframes marquee-reverse {
+        0% { transform: translateX(-50%); }
+        100% { transform: translateX(0%); }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+</script></main><footer class="w-full bg-surface-container-lowest pt-space-xl pb-space-lg"><div class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter mb-space-xl"><div class="lg:col-span-4 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm mb-space-xs"><div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center"><span class="font-headline-md text-headline-md text-secondary font-extrabold">SM</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-on-surface font-bold uppercase leading-none">SM PUBLICITY</span><span class="font-label-caps text-label-caps text-on-surface-variant tracking-widest mt-1">INTEGRATED ADVERTISING & DIGITAL AGENCY</span></div></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">We’re an integrated marketing agency in Surat, Gujarat. Complete one stop marketing solutions for your business. Elevating regional vision into global visual dominance.</p><div class="flex items-center gap-space-xs mt-space-xs"><div class="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></div><span class="font-mono-data text-mono-data text-secondary">SURAT COMMERCE NODE · ACTIVE</span></div></div><div class="lg:col-span-2 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-space-xs">Quick Links</span><nav class="flex flex-col gap-space-xs" data-active-classes="text-secondary font-bold"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="transition-colors text-secondary font-bold" data-path="about-us" href="#">About Us</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Services</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="our-work" href="#">Our Work</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="portfolio" href="#">Portfolio</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="careers" href="#">Careers</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="partners" href="#">Partners</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blog" href="#">Blog</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav></div><div class="lg:col-span-3 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-space-xs">Capabilities</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><span class="hover:text-on-surface transition-colors cursor-pointer">Digital Marketing</span><span class="hover:text-on-surface transition-colors cursor-pointer">Event Management</span><span class="hover:text-on-surface transition-colors cursor-pointer">Media & Advertising</span><span class="hover:text-on-surface transition-colors cursor-pointer">WhatsApp API</span><span class="hover:text-on-surface transition-colors cursor-pointer">Graphic Design</span><span class="hover:text-on-surface transition-colors cursor-pointer">Printing Services</span></div></div><div class="lg:col-span-3 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-space-xs">Surat Headquarters</span><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">124, First Floor, Massimo Complex, Near Bhimrad Metro Station, Bhimrad Althan Canal Road, Althan, Vesu, Surat - 395007</p><div class="flex flex-col gap-1 mt-space-xs font-mono-data text-mono-data"><a class="text-on-surface hover:text-secondary transition-colors" href="tel:+917600171298">+91 76001 71298</a><a class="text-on-surface hover:text-secondary transition-colors" href="mailto:info@smpublicity.com">info@smpublicity.com</a></div><div class="mt-space-sm"><span class="font-label-caps text-label-caps text-on-surface uppercase block mb-space-xs">Agency Dispatch</span><div class="flex items-center"><input class="w-full bg-surface-container-high px-space-sm py-2 rounded-l-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none" placeholder="Enter company email..." type="email"/><button class="bg-secondary text-on-secondary-fixed font-label-caps text-label-caps px-space-sm py-2 rounded-r-lg hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center"><span class="material-symbols-outlined text-sm">send</span></button></div></div></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><span class="font-mono-data text-mono-data text-on-surface-variant">© 2026 SM PUBLICITY. All Rights Reserved. Surat, Gujarat, India.</span><div class="flex items-center gap-space-md"><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-secondary transition-colors" href="#">INSTAGRAM</a><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-secondary transition-colors" href="#">LINKEDIN</a><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-secondary transition-colors" href="#">BEHANCE</a><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-secondary transition-colors" href="#">YOUTUBE</a></div></div></div></footer><a class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-secondary text-on-secondary-fixed flex items-center justify-center shadow-[0_0_20px_rgba(199,244,100,0.35)] hover:scale-105 transition-transform" href="#"><span class="material-symbols-outlined text-2xl">chat</span></a></body></html>
