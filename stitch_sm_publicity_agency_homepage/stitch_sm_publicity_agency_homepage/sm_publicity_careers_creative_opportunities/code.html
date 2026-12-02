@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed-variant":"#4810ce","surface":"#0c112b","tertiary-fixed":"#e6deff","on-surface-variant":"#e4beb7","tertiary-container":"#957eff","on-error-container":"#ffdad6","on-primary-container":"#5b0500","surface-container":"#191e38","secondary-fixed-dim":"#aad549","surface-container-highest":"#2e334f","tertiary-fixed-dim":"#cabeff","inverse-on-surface":"#2a2f4a","background":"#0c112b","secondary":"#aad549","on-secondary-fixed":"#141f00","primary":"#ffb4a6","outline-variant":"#5b403b","primary-fixed":"#ffdad4","surface-tint":"#ffb4a6","on-secondary":"#263500","on-tertiary-container":"#2b008a","on-background":"#dee1ff","surface-container-low":"#151a34","inverse-surface":"#dee1ff","on-secondary-fixed-variant":"#384e00","on-error":"#690005","surface-container-lowest":"#070c26","surface-variant":"#2e334f","on-tertiary":"#31009a","surface-bright":"#333753","on-surface":"#dee1ff","primary-fixed-dim":"#ffb4a6","outline":"#aa8983","primary-container":"#ff573d","on-secondary-container":"#202e00","on-primary-fixed-variant":"#900d00","on-tertiary-fixed":"#1c0062","inverse-primary":"#b7230f","on-primary":"#660600","on-primary-fixed":"#400200","error":"#ffb4ab","surface-container-high":"#232843","tertiary":"#cabeff","surface-dim":"#0c112b","error-container":"#93000a","secondary-fixed":"#c5f262","secondary-container":"#769d0d"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xl":"4.5rem","margin-mobile":"1.25rem","space-sm":"0.75rem","space-md":"1.5rem","gutter-mobile":"1rem","space-xs":"0.375rem","space-lg":"2.5rem","margin":"4rem","margin-tablet":"2rem","gutter":"1.5rem"},fontFamily:{"display-2xl-mobile":["Syne"],"label-caps":["Space Grotesk"],"display-2xl":["Syne"],"headline-lg":["Syne"],"body-sm":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Syne"],"mono-data":["Space Grotesk"],"body-xl":["Plus Jakarta Sans"],"headline-xl":["Syne"],"headline-lg-mobile":["Syne"],"headline-md":["Syne"]},fontSize:{"display-2xl-mobile":["48px",{"lineHeight":"52px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-caps":["12px",{"lineHeight":"16px","letterSpacing":"0.12em","fontWeight":"700"}],"display-2xl":["96px",{"lineHeight":"96px","letterSpacing":"-0.04em","fontWeight":"800"}],"headline-lg":["40px",{"lineHeight":"46px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"22px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["36px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"mono-data":["13px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"body-xl":["20px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-xl":["64px",{"lineHeight":"68px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 left-0 w-full z-50 bg-surface/70 backdrop-blur-2xl shadow-[0_4px_30px_rgba(0,0,0,0.35)]"><div class="h-20 max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm"><a class="flex items-center gap-space-xs group" data-path="home" href="#"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center transition-all duration-300 group-hover:bg-primary-container"><span class="font-label-caps text-label-caps text-primary group-hover:text-on-primary-container font-bold">SM</span></div><span class="font-headline-md text-headline-md tracking-tight uppercase text-on-surface group-hover:text-primary transition-colors">PUBLICITY</span></a></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="text-on-surface bg-surface-container-high rounded-lg"><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="home" href="#">Home</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="about-us" href="#">About Us</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="services" href="#">Services</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="our-work" href="#">Our Work</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="portfolio" href="#">Portfolio</a><a aria-current="page" class="px-space-xs py-space-xs font-label-caps uppercase transition-all text-on-surface bg-surface-container-high rounded-lg" data-path="careers" href="#">Careers</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="partners" href="#">Partners</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="blog" href="#">Blog</a><a class="px-space-xs py-space-xs font-label-caps text-label-caps uppercase text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-sm"><a class="px-space-md py-space-xs rounded bg-gradient-to-r from-primary-container to-secondary font-label-caps text-label-caps uppercase text-on-primary-container hover:from-secondary hover:to-primary-container transition-all shadow-[0_0_24px_rgba(255,87,61,0.25)] flex items-center justify-center" data-path="contact" href="#">LET'S TALK</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full overflow-hidden">
+<!-- Section 1: Navigation Breadcrumb & Live Telemetry Eyebrow -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin pt-space-md pb-space-xs">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm border-b border-outline-variant/20 pb-space-sm">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-mono-data text-mono-data">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span> Home
+        </a>
+<span class="text-on-surface-variant/40">/</span>
+<span class="text-primary font-bold tracking-wide">Careers &amp; Creative Opportunities</span>
+</nav>
+<div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-surface-container-high/70 backdrop-blur-md border border-outline-variant/30 w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-mono-data text-[11px] uppercase tracking-wider text-on-surface">
+          CAREERS // TALENT INCUBATOR &amp; CREATIVE HORIZONS • SURAT, GUJARAT
+        </span>
+</div>
+</div>
+</section>
+<!-- Section 2: Unique Hero — 3D Stepped Pathway to Creative Escalation -->
+<section class="relative w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin pt-space-lg pb-space-xl">
+<!-- Atmospheric Ambient Glows behind canvas -->
+<div class="absolute -top-24 left-1/4 w-[480px] h-[480px] bg-primary-container/15 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-1/3 right-10 w-[520px] h-[520px] bg-tertiary-container/15 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Hero Copy Column (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/80 border border-outline-variant/30 font-label-caps text-[10px] tracking-widest uppercase text-tertiary">
+            SURAT ATELIER RECRUITMENT 2025/2026
+          </span>
+<span class="hidden sm:inline font-mono-data text-mono-data text-on-surface-variant/60">
+            LOC: VESU MASSIMO COMPLEX
+          </span>
+</div>
+<h1 class="font-display-2xl text-display-2xl leading-[0.95] tracking-tight uppercase text-on-surface">
+          YOUR NEXT <br/>
+          CHAPTER <br/>
+<span class="bg-gradient-to-r from-primary-container via-primary to-secondary bg-clip-text text-transparent">
+            STARTS HERE.
+          </span>
+</h1>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl leading-relaxed">
+          Bring your ideas, fearless imagination, and meticulous craft. Join Surat's apex creative communications agency to build definitive campaigns for enterprise leaders across Gujarat and Western India.
+        </p>
+<!-- Dynamic Value Anchors -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-space-xs">
+<div class="p-space-xs rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">workspace_premium</span>
+<div>
+<span class="font-mono-data text-mono-data block text-on-surface font-semibold">Culture of Excellence</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Uncompromising rigor</span>
+</div>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0 mt-0.5">flag</span>
+<div>
+<span class="font-mono-data text-mono-data block text-on-surface font-semibold">Premier Gujarat Agency</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Top-tier brand mandates</span>
+</div>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 mt-0.5">supervisor_account</span>
+<div>
+<span class="font-mono-data text-mono-data block text-on-surface font-semibold">Direct Mentorship</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Founder Pradum Prajapati</span>
+</div>
+</div>
+</div>
+<!-- Action Triggers -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<a class="px-space-md py-space-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label-caps text-label-caps uppercase tracking-wider font-bold transition-all duration-300 hover:shadow-[0_0_28px_rgba(255,87,61,0.4)] flex items-center gap-2 group" href="#active-roles">
+            EXPLORE OPPORTUNITIES
+            <span class="material-symbols-outlined text-[18px] group-hover:translate-y-0.5 transition-transform">arrow_downward</span>
+</a>
+<a class="px-space-md py-space-sm rounded bg-surface-container-high/60 hover:bg-surface-container-highest border border-outline-variant/40 text-on-surface font-label-caps text-label-caps uppercase tracking-wider transition-all duration-300 flex items-center gap-2" href="#application-portal">
+            TALENT INQUIRY
+            <span class="material-symbols-outlined text-[18px] text-primary">arrow_outward</span>
+</a>
+</div>
+</div>
+<!-- Hero Visual Column (5 cols) — Illuminated Stepped Architectural Escalation Portal -->
+<div class="lg:col-span-5 relative mt-space-md lg:mt-0">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/30 shadow-[0_20px_50px_rgba(7,12,38,0.8)] flex items-center justify-center p-6 group">
+<!-- Geometric Pathway & Portal Background Illustration -->
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Futuristic architectural portal composition inside an avant-garde design studio, featuring illuminated glass steps floating upward into a glowing dimensional doorway. Vibrant neon coral and electric cyan lighting accents cut through midnight deep navy shadows. Floating acrylic geometric cards with typography glow subtly in atmospheric volumetric haze, representing high-octane creative career progression with luxury studio finish." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALcqQPtVhiHqvJIGDRTE2_fqy8VFYlBasDPem9HaUS-ZBOqwgXqbwu8MT4VKhVJFW6IAUWggYulaQOcn7ndgNEE2jcqhxCFjKlBHokyi4MQPfe_H91Q1lF8pdCU-zHxLgQGiDae_8IDFIQI9FZkpX50nX9CTKI2ha1ULKGiz3Mzkmsw-5myin16wQxEr8RHmPQ1GxoIt3I_wHuqYNPnEpf7NnDGg-H1H3ZAQ9YSBg')">
+</div>
+<!-- Frosted Scrim Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/40 to-transparent"></div>
+<!-- Interactive Holographic Talent Nodes -->
+<div class="relative z-10 w-full h-full flex flex-col justify-between pointer-events-none">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest/90 backdrop-blur-md border border-secondary/40 text-secondary font-mono-data text-[11px] uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> NODE // PATHWAY ACTIVE
+              </span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high/80 border border-outline-variant/40 font-mono-data text-[11px] text-on-surface-variant">
+                ESC-01
+              </span>
+</div>
+<!-- Floating Discipline Chips scattered in 3D perspective -->
+<div class="flex flex-col gap-2 my-auto pl-2">
+<div class="self-start px-3 py-1.5 rounded bg-surface-container-high/90 backdrop-blur-xl border border-primary/40 text-primary font-mono-data text-mono-data shadow-[0_4px_20px_rgba(255,87,61,0.25)] flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">view_in_ar</span> Brand Systems &amp; Identity
+              </div>
+<div class="self-end px-3 py-1.5 rounded bg-surface-container-high/90 backdrop-blur-xl border border-secondary/40 text-secondary font-mono-data text-mono-data shadow-[0_4px_20px_rgba(170,213,73,0.25)] flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">architecture</span> Monumental OOH &amp; 3D Motion
+              </div>
+<div class="self-start px-3 py-1.5 rounded bg-surface-container-high/90 backdrop-blur-xl border border-tertiary/40 text-tertiary font-mono-data text-mono-data shadow-[0_4px_20px_rgba(149,126,255,0.25)] flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">auto_stories</span> Vernacular Editorial &amp; Script
+              </div>
+</div>
+<!-- Base Floating Card Footnote -->
+<div class="p-3.5 rounded-lg bg-surface-container/80 backdrop-blur-xl border border-outline-variant/40 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded bg-primary-container/20 border border-primary-container/40 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div>
+<span class="font-headline-md text-[14px] text-on-surface block leading-tight">Fast-Track Trajectory</span>
+<span class="font-mono-data text-[11px] text-on-surface-variant">Annual reviews • Executive exposure</span>
+</div>
+</div>
+<span class="font-mono-data text-mono-data text-secondary font-bold">100% MERIT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Why Work With Us (Authentic Cultural Pillars) -->
+<section class="w-full bg-surface-container-lowest/80 py-space-xl border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div class="max-w-2xl flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-2 font-mono-data text-mono-data text-primary uppercase">
+<span class="w-2 h-2 rounded-full bg-primary"></span> PILLARS • THE ENGINE OF OUR CRAFT
+          </div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase">
+            WHY BUILD YOUR CAREER AT SM PUBLICITY?
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Where fearless imagination meets disciplined commercial execution across Gujarat's most ambitious enterprise brands.
+        </p>
+</div>
+<!-- 4 Visually Rich Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-low/70 backdrop-blur-xl border border-outline-variant/30 hover:border-primary transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data text-mono-data text-primary font-bold">01 // SYNERGY</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[22px]">diversity_3</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Creative Collaboration</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Interdisciplinary squads uniting graphic artists, copywriters, 3D specialists, and media buyers under one roof at Massimo Complex. No silos, no friction.
+            </p>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex items-center justify-between text-on-surface-variant">
+<span class="font-mono-data text-[12px]">Daily Standups • Vesu</span>
+<span class="material-symbols-outlined text-[16px] text-primary">hub</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-low/70 backdrop-blur-xl border border-outline-variant/30 hover:border-secondary transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data text-mono-data text-secondary font-bold">02 // MASTERY</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-[22px]">auto_graph</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Learning &amp; Growth</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Continuous hands-on exposure to high-octane campaigns—from 60-foot highway hoardings to luxury monographs and broadcast cricket activations.
+            </p>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex items-center justify-between text-on-surface-variant">
+<span class="font-mono-data text-[12px]">Field Inspections &amp; Press</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_up</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-low/70 backdrop-blur-xl border border-outline-variant/30 hover:border-tertiary transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data text-mono-data text-tertiary font-bold">03 // INVENT</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-[22px]">lightbulb</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">New Ideas &amp; Bold Thinking</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              A zero-bureaucracy atelier where fresh perspectives are celebrated, stress-tested, and transformed into market-defining artifacts and iconic town takeovers.
+            </p>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex items-center justify-between text-on-surface-variant">
+<span class="font-mono-data text-[12px]">Direct Prototype Pitching</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">psychology</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative rounded-xl p-space-md bg-surface-container-low/70 backdrop-blur-xl border border-outline-variant/30 hover:border-primary-container transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data text-mono-data text-primary-container font-bold">04 // RESULTS</span>
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[22px]">rocket_launch</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">High-Impact Delivery</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Working shoulder-to-shoulder with senior strategists and craft technicians who take collective pride in every printed sheet, digital push, and spatial footprint.
+            </p>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex items-center justify-between text-on-surface-variant">
+<span class="font-mono-data text-[12px]">100% In-House Precision</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">done_all</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Life At SM Publicity (Asymmetric Photo Collage & Culture) -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<span class="font-mono-data text-mono-data text-secondary uppercase tracking-widest block mb-1">
+          INSIDE MASSIMO COMPLEX, VESU • SURAT
+        </span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase">
+          LIFE INSIDE THE ATELIER.
+        </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+        A glimpse into our daily rhythm, creative brainstorms, print press checks, and collaborative milestones.
+      </p>
+</div>
+<!-- Asymmetric Collage Bento -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Frame 1: Design Studio (7 cols) -->
+<div class="md:col-span-7 rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/30 relative min-h-[380px] group flex flex-col justify-end p-space-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Interior of modern creative advertising studio in Surat, featuring designers gathered around Apple Silicon dual displays and tactile premium paper swatches. Dark architectural mood, clean brutalist concrete and warm ambient neon backlighting with open studio layout." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDhObkEBFPi3rDOsVMx8jj3HQcAPptBvYEwYEXGluecrd9MxvGqSq5Rrp5WafVNE-aKSTbUk4VwlAkqCtnSPsNGCCOTuSm79QmvT8NmVcPZYABrvrly-MsUIBA7Vr4xl5AhlLOcpV6aWaXF5P0k6OFuZpa2wuFveZGZdFL1VO3mQMpgPta0CZZR_VZAaHpGRMOB8u54IgP1AjW4tc1BH7_8aTDEeE9HEHNVbOGI3TM')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1 max-w-lg">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest/90 border border-outline-variant/40 font-mono-data text-[10px] text-primary uppercase w-fit">
+            THE DESIGN STUDIO • VESU
+          </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Collaborative Moodboarding &amp; Craft</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            State-of-the-art multi-display design benches where vernacular typography, spatial branding, and bespoke logotypes take physical shape.
+          </p>
+</div>
+</div>
+<!-- Frame 2: Creative Strategy Sessions (5 cols) -->
+<div class="md:col-span-5 rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/30 relative min-h-[380px] group flex flex-col justify-end p-space-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Creative leadership strategy session in a sleek boardroom with large blueprint layouts on the table. Senior creative director discussing outdoor billboard roadmaps and structural architectural dimensions with junior art directors. Deep midnight blue aesthetic with high-contrast warm studio lights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVfCGHMWdfv7VulCh50a2N74HlNMq1mojB8Zig5mo457_W7pq-MYvs70vVVR47ns_bc4Brgd_3rG_IPNFrYTbjo9xoaFwNgyR5K2Jkz-8OV3fr1_Bn_o98kv3HyKs-Nk5blDuDLtlmBU0RTNOzMnAYSHy-p83AKCaPlC6wcXWuP0TvewIklSOP4v6Q6huqzT6X9YOkfWfkRGzs9MvUp6MD1v4CXkfNzgI6AzWbUZg')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest/90 border border-outline-variant/40 font-mono-data text-[10px] text-secondary uppercase w-fit">
+            STRATEGY ROOM
+          </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Leadership &amp; Mentorship</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Direct strategy debriefs with Founder Pradum Prajapati evaluating unipolar vantage points and typography angles.
+          </p>
+</div>
+</div>
+<!-- Frame 3: Pre-Press & Production Calibration (5 cols) -->
+<div class="md:col-span-5 rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/30 relative min-h-[340px] group flex flex-col justify-end p-space-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up shot of print press technician and graphic designer examining high-end foil deboss dies, spot UV swatches, and 300 DPI master color proofs under a precision magnifying loupe. Industrial artisanal craft in Surat Gujarat." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3jfOishhMac_ANv6wDiqvcSeq4XL_TYD8xEm3MSfFnlg7UtSOVp1O0kIC7Udk5iPxnpP8jb538NTqWyajyUr2geYHCImzuNcB8knuoBpY8fgzv0GAz355LvwJbSJrpZ_zIVSXVc5POMQdLnsJUAyRKJqAeWOv2B23H13hWuDbpn5zEuc97p9qc9ZEj7MjzOXS0uLK4XS1ztoK5IumtjARcPVbPcS6-xyfEAAEn28')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest/90 border border-outline-variant/40 font-mono-data text-[10px] text-tertiary uppercase w-fit">
+            PRE-PRESS CALIBRATION
+          </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Artisanal Print Precision</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Inspecting metallic foils, substrate textures, and Pantone calibrations before monumental deployment.
+          </p>
+</div>
+</div>
+<!-- Frame 4: Milestone Celebrations & Campaign Wins (7 cols) -->
+<div class="md:col-span-7 rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant/30 relative min-h-[340px] group flex flex-col justify-end p-space-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant commercial creative team celebrating a successful city-wide campaign rollout inside modern studio lounge. Genuine smiles, high fives, espresso cups, festive energy, glowing digital screen showing live stadium activation photos." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZRbUEcESc1YBJiii1V3b6m2jrLuFLU7M_Tx7kuWbiC6EcTFHNW86RyA13Zi_Abn0GQzObM47qxrZruFRmTewfnJnPKJplkFRMwSIron2K0U2LZAaSjZKHeYEXuG2kji60rezBTg2s8j6hRrMhihxiw1zJYYh_LIsq_KbbWwSDq68PHF-4GXI3FV3iRaPTEh3r94_dlYUa2-9xBS0PezoTC8H3wK_414BIR5ql0QY')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col gap-1 max-w-lg">
+<span class="px-2 py-0.5 rounded bg-surface-container-highest/90 border border-outline-variant/40 font-mono-data text-[10px] text-primary-container uppercase w-fit">
+            COLLABORATIVE WINS
+          </span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Celebrating Monumental Milestones</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Post-campaign debriefs celebrating high-impact box cricket tournaments, Diwali outdoor takeovers, and corporate identity launches.
+          </p>
+</div>
+</div>
+</div>
+<!-- Editorial Floating Quote Panel -->
+<div class="mt-space-lg p-space-lg rounded-xl bg-gradient-to-r from-surface-container-high/70 via-surface-container/60 to-surface-container-high/70 backdrop-blur-2xl border border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[36px] shrink-0 mt-1">format_quote</span>
+<blockquote class="font-body-xl text-body-xl italic text-on-surface max-w-3xl">
+          “We don't believe in standard corporate cubicles. We craft an environment where craftspeople can produce the defining work of their careers.”
+        </blockquote>
+</div>
+<div class="flex flex-col text-left md:text-right shrink-0">
+<span class="font-mono-data text-mono-data text-on-surface font-bold">Pradum Prajapati</span>
+<span class="font-mono-data text-[12px] text-on-surface-variant">Founder &amp; Managing Director</span>
+</div>
+</div>
+</section>
+<!-- Section 5: Current Opportunities & Talent Tracks -->
+<section class="w-full bg-surface-container-lowest/90 py-space-xl border-t border-outline-variant/20" id="active-roles">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-md">
+<div>
+<span class="font-mono-data text-mono-data text-primary uppercase tracking-widest block mb-1">
+            OPEN POSITIONS • ON-SITE VESU, SURAT
+          </span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase">
+            ACTIVE OPENINGS &amp; CREATIVE ROLES
+          </h2>
+</div>
+<div class="font-mono-data text-mono-data text-on-surface-variant">
+          Showing 4 verified active roles • Updated this week
+        </div>
+</div>
+<!-- Filter Tabs (Client Interactive via inline script) -->
+<div class="flex items-center gap-2 overflow-x-auto pb-space-sm mb-space-md scrollbar-none" id="role-filter-bar">
+<button class="filter-tab active-tab px-4 py-2 rounded font-label-caps text-label-caps uppercase bg-primary text-on-primary transition-all" data-filter="all" type="button">
+          All Disciplines
+        </button>
+<button class="filter-tab px-4 py-2 rounded font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-filter="creative" type="button">
+          Creative &amp; Design
+        </button>
+<button class="filter-tab px-4 py-2 rounded font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-filter="content" type="button">
+          Content &amp; Strategy
+        </button>
+<button class="filter-tab px-4 py-2 rounded font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-filter="media" type="button">
+          Media &amp; OOH
+        </button>
+<button class="filter-tab px-4 py-2 rounded font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-filter="accounts" type="button">
+          Client Servicing
+        </button>
+</div>
+<!-- Opportunities Grid -->
+<div class="flex flex-col gap-space-sm" id="roles-container">
+<!-- Role 1: Senior Graphic Designer -->
+<div class="role-card rounded-xl p-space-md bg-surface-container-low/80 backdrop-blur-xl border border-outline-variant/30 hover:border-primary transition-all duration-300" data-category="creative">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-primary-container/20 border border-primary-container/40 font-mono-data text-[11px] text-primary uppercase">
+                  Brand Studio
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">location_on</span> Surat • On-Site
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">schedule</span> Full-Time
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Senior Graphic Designer &amp; Visual Identity Specialist</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Craft bespoke visual identities, typography guidelines, luxury print collateral, and packaging systems for regional enterprise leaders in textiles, diamond manufacturing, and luxury real estate.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1 font-mono-data text-[12px] text-on-surface-variant/80">
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Adobe Illustrator</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Figma</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Typography Master</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Luxury Packaging</span>
+</div>
+</div>
+<div class="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-space-sm shrink-0">
+<span class="font-mono-data text-mono-data text-secondary">Exp: 3–6 Years</span>
+<a class="px-space-md py-space-xs rounded bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps uppercase tracking-wider border border-outline-variant/40 hover:border-transparent transition-all flex items-center gap-2" href="#application-portal" onclick="preselectRole('Senior Graphic Designer &amp; Visual Identity Specialist')">
+                APPLY FOR THIS ROLE
+                <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Role 2: Creative Copywriter -->
+<div class="role-card rounded-xl p-space-md bg-surface-container-low/80 backdrop-blur-xl border border-outline-variant/30 hover:border-secondary transition-all duration-300" data-category="content">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/30 border border-secondary/40 font-mono-data text-[11px] text-secondary uppercase">
+                  Content &amp; Social
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">location_on</span> Surat • On-Site
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">schedule</span> Full-Time
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Creative Copywriter &amp; Vernacular Content Strategist</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Develop punchy, unforgettable brand narratives, highway billboard taglines, social editorial concepts, and multilingual campaign messaging in fluent English and colloquial Gujarati.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1 font-mono-data text-[12px] text-on-surface-variant/80">
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Gujarati Copywriting</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">OOH Headlines</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Scriptwriting</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Brand Manifestos</span>
+</div>
+</div>
+<div class="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-space-sm shrink-0">
+<span class="font-mono-data text-mono-data text-secondary">Exp: 2–5 Years</span>
+<a class="px-space-md py-space-xs rounded bg-surface-container-high hover:bg-secondary text-on-surface hover:text-on-secondary font-label-caps text-label-caps uppercase tracking-wider border border-outline-variant/40 hover:border-transparent transition-all flex items-center gap-2" href="#application-portal" onclick="preselectRole('Creative Copywriter &amp; Vernacular Content Strategist')">
+                APPLY FOR THIS ROLE
+                <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Role 3: OOH Media Planner -->
+<div class="role-card rounded-xl p-space-md bg-surface-container-low/80 backdrop-blur-xl border border-outline-variant/30 hover:border-tertiary transition-all duration-300" data-category="media">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-tertiary-container/30 border border-tertiary/40 font-mono-data text-[11px] text-tertiary uppercase">
+                  Media &amp; Infrastructure
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">location_on</span> Surat • On-Site
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">schedule</span> Full-Time
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">OOH Media Planner &amp; Campaign Coordinator</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Coordinate high-frequency unipolar hoarding networks, box cricket tournament branding, transit takeovers, and municipal regulatory compliance across Surat and greater South Gujarat.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1 font-mono-data text-[12px] text-on-surface-variant/80">
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">OOH Inventory</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Site Traffic Auditing</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Vendor Operations</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Media Scheduling</span>
+</div>
+</div>
+<div class="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-space-sm shrink-0">
+<span class="font-mono-data text-mono-data text-secondary">Exp: 2–4 Years</span>
+<a class="px-space-md py-space-xs rounded bg-surface-container-high hover:bg-tertiary-container text-on-surface hover:text-on-tertiary-container font-label-caps text-label-caps uppercase tracking-wider border border-outline-variant/40 hover:border-transparent transition-all flex items-center gap-2" href="#application-portal" onclick="preselectRole('OOH Media Planner &amp; Campaign Coordinator')">
+                APPLY FOR THIS ROLE
+                <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Role 4: Client Growth & Account Director -->
+<div class="role-card rounded-xl p-space-md bg-surface-container-low/80 backdrop-blur-xl border border-outline-variant/30 hover:border-primary transition-all duration-300" data-category="accounts">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-3xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-primary/20 border border-primary/40 font-mono-data text-[11px] text-primary uppercase">
+                  Client Servicing
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">location_on</span> Surat • On-Site
+                </span>
+<span class="px-2.5 py-0.5 rounded bg-surface-container-high border border-outline-variant/30 font-mono-data text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">schedule</span> Full-Time
+                </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Client Growth &amp; Account Director</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Interface directly with premier textile, jewelry, and real estate enterprises to steer integrated omnichannel marketing mandates from brief ingestion to flawless multi-site execution.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1 font-mono-data text-[12px] text-on-surface-variant/80">
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Key Accounts</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Campaign Budgets</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Client Strategy</span>
+<span class="bg-surface-container-highest/60 px-2 py-0.5 rounded">Enterprise Sales</span>
+</div>
+</div>
+<div class="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-space-sm shrink-0">
+<span class="font-mono-data text-mono-data text-secondary">Exp: 4–7 Years</span>
+<a class="px-space-md py-space-xs rounded bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps uppercase tracking-wider border border-outline-variant/40 hover:border-transparent transition-all flex items-center gap-2" href="#application-portal" onclick="preselectRole('Client Growth &amp; Account Director')">
+                APPLY FOR THIS ROLE
+                <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- General Application Note Box -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container/60 border border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary/15 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+<div>
+<h4 class="font-headline-md text-[18px] text-on-surface">Don't see your exact role listed?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">We always welcome exceptional portfolios in 3D Motion, Creative Code, UI/UX, or Print Engineering.</p>
+</div>
+</div>
+<a class="px-space-md py-space-xs rounded bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-secondary font-label-caps text-label-caps uppercase tracking-wider border border-secondary/40 transition-all shrink-0" href="#application-portal" onclick="preselectRole('General Portfolio Submission')">
+          SUBMIT GENERAL PORTFOLIO
+        </a>
+</div>
+</div>
+</section>
+<!-- Section 6: Talent Application Portal (Form & Atelier Specifications) -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl" id="application-portal">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Guidance & Direct Contacts (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-data text-mono-data text-secondary uppercase tracking-widest block">
+            TRANSMISSION PORTAL // DIRECT INTAKE
+          </span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase">
+            SUBMIT YOUR APPLICATION
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Ready to make an impact? Share your details, live portfolio, and creative perspective with our leadership team.
+          </p>
+</div>
+<!-- Evaluation Criteria Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low/70 border border-outline-variant/30 flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps uppercase text-primary tracking-wider">
+            WHAT WE VALUE MOST
+          </span>
+<div class="grid grid-cols-2 gap-3">
+<div class="p-2.5 rounded bg-surface-container/60 border border-outline-variant/20">
+<span class="font-mono-data text-[13px] text-on-surface font-bold block">01 / Rigor</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Relentless typography and production precision.</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container/60 border border-outline-variant/20">
+<span class="font-mono-data text-[13px] text-on-surface font-bold block">02 / Curiosity</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Hungry to learn print chemistry and creative tech.</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container/60 border border-outline-variant/20">
+<span class="font-mono-data text-[13px] text-on-surface font-bold block">03 / Speed</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Rapid conceptualization without craft erosion.</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container/60 border border-outline-variant/20">
+<span class="font-mono-data text-[13px] text-on-surface font-bold block">04 / Synergy</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Generous team players who value shared victory.</span>
+</div>
+</div>
+</div>
+<!-- Direct Studio Coordinates -->
+<div class="p-space-md rounded-xl bg-surface-container-high/40 border border-outline-variant/30 flex flex-col gap-space-xs font-mono-data text-mono-data">
+<div class="flex items-center gap-2 text-on-surface font-bold mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]">corporate_fare</span>
+            SURAT ATELIER HEADQUARTERS
+          </div>
+<p class="text-on-surface-variant">
+            Massimo Complex, Althan-Vesu Road, Surat, Gujarat 395007, India
+          </p>
+<div class="flex items-center gap-2 text-on-surface-variant pt-2 border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-[16px] text-secondary">mail</span>
+<span>Direct Talent Desk: <a class="text-primary hover:underline" href="mailto:careers@smpublicity.com">careers@smpublicity.com</a></span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">phone</span>
+<span>Studio Line: <a class="text-on-surface hover:text-primary transition-colors" href="tel:+917600171298">+91 76001 71298</a></span>
+</div>
+</div>
+<!-- Review SLA Telemetry -->
+<div class="p-3 rounded-lg bg-surface-container-highest/40 border border-secondary/30 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">verified</span>
+<span class="font-body-sm text-[13px] text-on-surface-variant">
+            Every submission is personally reviewed by Founder Pradum Prajapati and Senior Directors within <strong class="text-on-surface">48 business hours</strong>.
+          </span>
+</div>
+</div>
+<!-- Right Column: Interactive Form (7 cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container-low/90 backdrop-blur-2xl border border-outline-variant/40 p-space-md md:p-space-lg shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+<form class="flex flex-col gap-space-sm" id="talent-form" onsubmit="event.preventDefault(); handleApplicationSubmit();">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-name">
+                Full Name *
+              </label>
+<input class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors" id="applicant-name" placeholder="e.g. Aarav Mehta" required="" type="text"/>
+</div>
+<!-- Email Address -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-email">
+                Email Address *
+              </label>
+<input class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors" id="applicant-email" placeholder="aarav@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<!-- Phone Number -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-phone">
+                Phone Number (WhatsApp) *
+              </label>
+<input class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors" id="applicant-phone" placeholder="+91 98765 43210" required="" type="tel"/>
+</div>
+<!-- Position Select -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-role">
+                Position Applying For *
+              </label>
+<select class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors" id="applicant-role" required="">
+<option class="bg-surface text-on-surface" disabled="" selected="" value="">Select a discipline track...</option>
+<option class="bg-surface text-on-surface" value="Senior Graphic Designer &amp; Visual Identity Specialist">Senior Graphic Designer &amp; Visual Identity Specialist</option>
+<option class="bg-surface text-on-surface" value="Creative Copywriter &amp; Vernacular Content Strategist">Creative Copywriter &amp; Vernacular Content Strategist</option>
+<option class="bg-surface text-on-surface" value="OOH Media Planner &amp; Campaign Coordinator">OOH Media Planner &amp; Campaign Coordinator</option>
+<option class="bg-surface text-on-surface" value="Client Growth &amp; Account Director">Client Growth &amp; Account Director</option>
+<option class="bg-surface text-on-surface" value="General Portfolio Submission">General Portfolio Submission (3D, Motion, Creative Code)</option>
+</select>
+</div>
+</div>
+<!-- Portfolio / LinkedIn URL -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-url">
+              Portfolio URL / Behance / LinkedIn *
+            </label>
+<input class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors" id="applicant-url" placeholder="https://behance.net/yourname or personal website" required="" type="url"/>
+</div>
+<!-- Drag and Drop Resume / Work Deck Upload Zone -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant">
+              Resume &amp; Work Deck (PDF, Max 25MB)
+            </label>
+<div class="w-full rounded-lg border-2 border-dashed border-outline-variant/40 bg-surface-container/50 hover:bg-surface-container/80 hover:border-primary transition-all p-space-md flex flex-col items-center justify-center text-center cursor-pointer" id="dropzone">
+<span class="material-symbols-outlined text-[32px] text-primary mb-1">cloud_upload</span>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold" id="dropzone-text">
+                Click to browse or drag and drop your PDF portfolio
+              </p>
+<p class="font-mono-data text-[11px] text-on-surface-variant/60 mt-0.5">
+                PDF format only • Under 25MB
+              </p>
+<input accept=".pdf" class="hidden" id="file-input" onchange="handleFileSelect(this)" type="file"/>
+</div>
+</div>
+<!-- Cover Note -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-[11px] uppercase tracking-wider text-on-surface-variant" for="applicant-message">
+              Tell us about your creative journey &amp; why SM PUBLICITY
+            </label>
+<textarea class="w-full bg-surface-container/80 rounded px-3.5 py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 border border-outline-variant/40 focus:border-primary-container focus:outline-none transition-colors resize-none" id="applicant-message" placeholder="Tell us about your proudest work, your commercial instincts, and how you elevate high-impact brand campaigns..." rows="3"></textarea>
+</div>
+<!-- Submit CTA -->
+<div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<button class="w-full sm:w-auto px-space-lg py-space-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label-caps text-label-caps uppercase tracking-wider font-bold transition-all duration-300 hover:shadow-[0_0_24px_rgba(255,87,61,0.35)] flex items-center justify-center gap-2" id="submit-btn" type="submit">
+<span>SUBMIT APPLICATION</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<span class="font-mono-data text-[11px] text-on-surface-variant/60 text-center sm:text-right">
+              Protected by non-disclosure • No third-party sharing
+            </span>
+</div>
+<!-- Dynamic Success Message Alert -->
+<div class="hidden mt-3 p-space-sm rounded bg-secondary-container/40 border border-secondary text-on-surface flex items-center gap-3" id="form-success">
+<span class="material-symbols-outlined text-secondary text-[24px]">check_circle</span>
+<div class="font-body-sm text-[13px]">
+<strong class="font-bold text-secondary">Transmission Received!</strong> Our Creative Director will review your portfolio and get back to you within 48 hours.
+            </div>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Section 7: Creative Closing Banner -->
+<section class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin pb-space-xl">
+<div class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-lowest p-space-lg md:p-space-xl border border-outline-variant/40 shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
+<!-- Background Ambient Geometric Luminous Trails -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute left-1/3 -top-10 w-80 h-80 bg-secondary/15 rounded-full blur-[90px] pointer-events-none"></div>
+<div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="inline-flex items-center gap-2 font-mono-data text-mono-data text-secondary uppercase tracking-widest">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span> JOIN GUJARAT'S CREATIVE FOREFRONT
+          </span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight uppercase leading-tight">
+            GOOD IDEAS START WITH GREAT PEOPLE.
+          </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant">
+            Take the next step and explore opportunities with SM PUBLICITY. Let's engineer extraordinary brand dominance together.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm shrink-0">
+<a class="px-space-lg py-space-sm rounded bg-gradient-to-r from-primary-container to-secondary text-on-primary-container font-label-caps text-label-caps uppercase tracking-wider font-bold transition-all text-center hover:shadow-[0_0_24px_rgba(255,87,61,0.3)]" href="#active-roles">
+            BROWSE OPENINGS
+          </a>
+<a class="px-space-md py-space-sm rounded bg-surface-container-highest/80 hover:bg-surface-bright text-on-surface font-label-caps text-label-caps uppercase tracking-wider border border-outline-variant/40 transition-all flex items-center justify-center gap-2 text-center" href="https://wa.me/917600171298" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-secondary text-[20px]">chat</span>
+            CONNECT ON WHATSAPP
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Filters, Role Preselection & Form Submission -->
+<script>
+    // Role filter functionality
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const roleCards = document.querySelectorAll('.role-card');
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        // Reset classes
+        filterTabs.forEach(t => {
+          t.classList.remove('bg-primary', 'text-on-primary');
+          t.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        // Activate current
+        tab.classList.add('bg-primary', 'text-on-primary');
+        tab.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+        const filter = tab.getAttribute('data-filter');
+        roleCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Preselect Role in Form Dropdown
+    function preselectRole(roleName) {
+      const selectElem = document.getElementById('applicant-role');
+      if (selectElem) {
+        selectElem.value = roleName;
+      }
+    }
+
+    // Drag and Drop simulation for file upload
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('file-input');
+    const dropzoneText = document.getElementById('dropzone-text');
+
+    if (dropzone && fileInput) {
+      dropzone.addEventListener('click', () => fileInput.click());
+      dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropzone.classList.add('border-primary', 'bg-surface-container-highest');
+      });
+      dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('border-primary', 'bg-surface-container-highest');
+      });
+      dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('border-primary', 'bg-surface-container-highest');
+        if (e.dataTransfer.files.length > 0) {
+          dropzoneText.innerHTML = '<span class="text-secondary font-mono-data">' + e.dataTransfer.files[0].name + ' (' + Math.round(e.dataTransfer.files[0].size / 1024) + ' KB) Attached</span>';
+        }
+      });
+    }
+
+    function handleFileSelect(input) {
+      if (input.files && input.files[0]) {
+        dropzoneText.innerHTML = '<span class="text-secondary font-mono-data">' + input.files[0].name + ' (' + Math.round(input.files[0].size / 1024) + ' KB) Attached</span>';
+      }
+    }
+
+    // Submission micro-interaction
+    function handleApplicationSubmit() {
+      const submitBtn = document.getElementById('submit-btn');
+      const successBox = document.getElementById('form-success');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span> TRANSMITTING...';
+
+      setTimeout(() => {
+        submitBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">check</span> SUBMITTED';
+        submitBtn.classList.remove('from-primary-container', 'to-secondary');
+        submitBtn.classList.add('bg-secondary', 'text-on-secondary');
+        successBox.classList.remove('hidden');
+      }, 900);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest"><div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter"><div class="lg:col-span-4 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center"><span class="font-label-caps text-label-caps text-primary font-bold">SM</span></div><span class="font-headline-md text-headline-md tracking-tight uppercase text-on-surface">PUBLICITY</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">High-octane commercial creative production atelier combining brutalist tension and kinetic visual engineering.</p><div class="flex flex-col gap-space-xs mt-space-xs"><div class="flex items-start gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[20px] mt-0.5">location_on</span><span class="font-mono-data text-mono-data">Massimo Complex, Althan, Vesu, Surat, Gujarat, India</span></div><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[20px]">call</span><a class="font-mono-data text-mono-data hover:text-on-surface transition-colors" href="tel:+917600171298">+91 76001 71298</a></div><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-primary text-[20px]">mail</span><a class="font-mono-data text-mono-data hover:text-on-surface transition-colors" href="mailto:info@smpublicity.com">info@smpublicity.com</a></div></div></div><div class="lg:col-span-2 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-wider mb-space-xs">Quick Links</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="our-work" href="#">Our Work</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="portfolio" href="#">Portfolio</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="careers" href="#">Careers</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="partners" href="#">Partners</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="blog" href="#">Blog</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></div><div class="lg:col-span-3 flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps uppercase text-primary tracking-wider mb-space-xs">Services</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Billboard &amp; OOH Domination</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Digital Production Atelier</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Kinetic Motion &amp; CGI</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Omnichannel Ad Campaigns</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Brand Strategy &amp; Systems</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Print &amp; Spatial Experiences</a></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-caps text-label-caps uppercase text-primary tracking-wider">Transmissions</span><p class="font-body-sm text-body-sm text-on-surface-variant">Receive exclusive dispatches on creative technology, urban spatial media, and case studies.</p><form class="flex flex-col gap-space-xs" onsubmit="return false;"><div class="bg-surface-container-high rounded p-space-xs flex items-center justify-between"><input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none w-full px-space-xs" placeholder="Enter work email" type="email"/><button class="px-space-sm py-space-xs rounded bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase hover:bg-secondary hover:text-on-secondary transition-all" type="button">Join</button></div><span class="font-mono-data text-mono-data text-on-surface-variant/60">Strict confidentiality guaranteed. No promotional clutter.</span></form></div></div><div class="mt-space-xl pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm bg-surface-container-lowest"><span class="font-mono-data text-mono-data text-on-surface-variant">© 2025 SM PUBLICITY. All rights reserved. Surat Headquarters.</span><div class="flex items-center gap-space-md"><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">Terms of Service</a><a class="font-mono-data text-mono-data text-on-surface-variant hover:text-on-surface transition-colors" data-path="security" href="#">Security</a></div></div></div></footer></body></html>
